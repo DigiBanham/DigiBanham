@@ -44,26 +44,23 @@ I'm transitioning into IT infrastructure, combining professional end-user suppor
 | **End-User Support** | Account and application troubleshooting, remote assistance, hardware configuration, issue escalation, technical documentation |
 | **Version Control & Tools** | Git, GitHub, Visual Studio Code |
 
-## 💻 Featured Project
+## 💻 Featured Projects
 
-### 🏗️ [Active Directory & Windows Infrastructure Homelab](https://github.com/DigiBanham/Active-Directory-DS-Portfolio)
+Both projects use the same Windows Server 2025 / Windows 11 VirtualBox homelab. The repositories separate professional competencies, not independent deployments.
 
-A simulated enterprise Windows domain environment built to develop practical skills in infrastructure deployment, systems administration, security, and help desk troubleshooting.
+### 🏢 [Active Directory Domain Services Portfolio](https://github.com/DigiBanham/Active-Directory-DS-Portfolio)
 
-**Lab environment:** Windows Server 2025, Windows 11, Oracle VirtualBox, PowerShell and Windows administrative tools.
+- Deployed AD DS and verified domain integration, directory health and domain-user authentication.
+- Provisioned and verified 1,000 lab users using an attributed third-party PowerShell script; administered users, OUs, groups and account policies.
+- Practiced authentication troubleshooting, password recovery and least-privilege delegation with RSAT; validated authorized and denied operations.
 
-**Implementation highlights:**
+### 🌐 [Windows Server Infrastructure Lab](https://github.com/DigiBanham/Windows-Server-Infrastructure-Lab)
 
-- Deployed a Windows Server domain controller and integrated a Windows 11 client into the Active Directory domain.
-- Configured DNS, DHCP, RRAS/NAT, and NTP; verified client authentication, network addressing, name resolution, and internet connectivity.
-- Provisioned and verified 1,000 lab user accounts using a third-party PowerShell script and directory queries; administered OUs, users, and security groups.
-- Configured password and account lockout policies; simulated help desk incidents involving password resets, account unlocks, disabled accounts, and logon restrictions.
-- Delegated HR password reset permissions to a dedicated Help Desk security group and used RSAT to validate authorized and denied administrative operations.
-- Investigated DNS forwarding and Group Policy Management issues, documenting troubleshooting methods and verified outcomes.
+- Built and configured the virtual environment, static addressing, DNS, DHCP and RRAS/NAT.
+- Verified client network connectivity and investigated DNS registration, forwarder reachability and Windows Time synchronization.
+- Documented initial group-based NTFS permissions, with effective access and file services expansion in progress.
 
-The repository includes infrastructure diagrams, implementation documentation, PowerShell commands, screenshots, and troubleshooting case studies. Configurations and test results are documented separately from ongoing learning objectives.
-
-📂 **[Explore the homelab repository](https://github.com/DigiBanham/Active-Directory-DS-Portfolio)**
+Both repositories include implementation documentation, commands, evidence and troubleshooting case studies. Completed results are distinguished from ongoing learning.
 
 ---
 
@@ -74,7 +71,7 @@ The repository includes infrastructure diagrams, implementation documentation, P
 - **Windows Administration:** Group Policy application and troubleshooting, shared folders, NTFS permissions, and effective access validation.
 - **Networking:** CompTIA Network+ preparation and practical network troubleshooting.
 
-Longer-term projects include Windows Server Core administration, advanced PowerShell automation, and hybrid identity with Microsoft Entra ID.
+Upcoming learning: Microsoft 365 and Entra ID administration after initial ITSM and Tier 1 exercises. Longer-term projects include Windows Server Core, advanced PowerShell automation, and hybrid identity.
 
 ## 🎯 My Direction
 
