@@ -9,6 +9,7 @@
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Active Directory](https://img.shields.io/badge/Active_Directory-2563EB?style=for-the-badge&logo=microsoft&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-293E40?style=for-the-badge)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -25,7 +26,7 @@ Bilingual: English • Spanish
 
 I'm a cybersecurity graduate and CompTIA A+ certified professional with over five years of higher-education experience supporting students and staff, troubleshooting account and application issues, documenting service requests, and improving operational processes.
 
-I'm transitioning into IT infrastructure, combining professional end-user support experience with hands-on Windows systems administration, identity management, networking, and technical troubleshooting through my homelab projects.
+I'm transitioning into IT infrastructure, combining professional end-user support experience with hands-on Windows systems administration, identity management, networking, and technical troubleshooting through my homelab projects. My current lab work applies those skills to simulated ServiceNow tickets, from intake and diagnosis to resolution notes and escalation.
 
 - 🎓 B.S. in Cybersecurity — May 2025
 - 🏅 CompTIA A+ certified | Network+ in progress
@@ -37,6 +38,7 @@ I'm transitioning into IT infrastructure, combining professional end-user suppor
 | Area | Technologies & Practical Experience |
 | --- | --- |
 | **Operating Systems & Virtualization** | Windows Server 2025, Windows 11, Oracle VirtualBox |
+| **IT Service Management (lab)** | ServiceNow incident intake, classification, prioritization, assignment, work and resolution notes, Tier 2 escalation |
 | **Identity & Access Management** | AD DS, ADUC, users, groups, OUs, domain join, delegated administration, least privilege |
 | **Account Security & Support** | Password resets, account unlocks, account restrictions, Group Policy account policies, fine-grained password policies |
 | **Networking & Infrastructure** | TCP/IP, IPv4, DNS, DHCP, RRAS, NAT, Windows Time/NTP, connectivity troubleshooting |
@@ -46,7 +48,13 @@ I'm transitioning into IT infrastructure, combining professional end-user suppor
 
 ## 💻 Featured Projects
 
-Both projects use the same Windows Server 2025 / Windows 11 VirtualBox homelab. The repositories separate professional competencies, not independent deployments.
+All three projects use the same Windows Server 2025 / Windows 11 VirtualBox homelab. The repositories separate professional competencies, not independent deployments. ServiceNow records in the ticketing lab are simulated and managed separately from the Windows environment.
+
+### 🎫 [IT Support and Ticketing Lab](https://github.com/DigiBanham/IT-Support-and-Ticketing)
+
+- Documented three simulated ServiceNow support scenarios: a domain account lockout, a delegated password-reset access denial and a new employee domain account.
+- Investigated the lockout in ADUC, recovered the account and recorded the incident as Resolved; provisioned the new account in its departmental OU with a required password change at first sign-in.
+- Reproduced the permission-denied error outside the Help Desk account's delegated scope and escalated it to Tier 2 for authorization review without modifying permissions.
 
 ### 🏢 [Active Directory Domain Services Portfolio](https://github.com/DigiBanham/Active-Directory-DS-Portfolio)
 
@@ -60,22 +68,22 @@ Both projects use the same Windows Server 2025 / Windows 11 VirtualBox homelab. 
 - Verified client network connectivity and investigated DNS registration, forwarder reachability and Windows Time synchronization.
 - Documented initial group-based NTFS permissions, with effective access and file services expansion in progress.
 
-Both repositories include implementation documentation, commands, evidence and troubleshooting case studies. Completed results are distinguished from ongoing learning.
+Each repository documents implementation steps, verification evidence and troubleshooting. Completed results are kept separate from ongoing learning.
 
 ---
 
 ## 📚 Currently Learning
 
-- **IT Service Management & Tier 1 Support:** ticketing workflows, prioritization, escalation, Windows endpoint troubleshooting, and resolution verification.
+- **IT Service Management & Tier 1 Support:** Service Catalog request fulfillment, approvals, assignment-group routing, SLA awareness, formal ticket closure, and ticket-based Windows endpoint troubleshooting.
 - **Authentication Diagnostics:** Windows Event Viewer, account lockout investigation, and native Active Directory PowerShell diagnostics.
 - **Windows Administration:** Group Policy application and troubleshooting, shared folders, NTFS permissions, and effective access validation.
 - **Networking:** CompTIA Network+ preparation and practical network troubleshooting.
 
-Upcoming learning: Microsoft 365 and Entra ID administration after initial ITSM and Tier 1 exercises. Longer-term projects include Windows Server Core, advanced PowerShell automation, and hybrid identity.
+Upcoming learning: Microsoft 365 and Entra ID administration. Longer-term projects include Windows Server Core, advanced PowerShell automation, and hybrid identity.
 
 ## 🎯 My Direction
 
-My immediate focus is applying my professional support background and technical skills in IT Support, Desktop Support, or Junior Systems Administration. Long term, I aim to build on this foundation toward cloud infrastructure and engineering.
+My immediate focus is applying my professional support background and technical skills in IT Support, Desktop Support, or Junior Systems Administration, ideally at a managed service provider (MSP). Long term, I aim to build on this foundation toward cloud infrastructure and engineering.
 
 ---
 
