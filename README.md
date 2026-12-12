@@ -38,10 +38,10 @@ I'm transitioning into IT infrastructure, combining professional end-user suppor
 | Area | Technologies & Practical Experience |
 | --- | --- |
 | **Operating Systems & Virtualization** | Windows Server 2025, Windows 11, Oracle VirtualBox |
-| **IT Service Management (lab)** | ServiceNow incident intake, classification, prioritization, assignment, work and resolution notes, Tier 2 escalation |
+| **IT Service Management (lab)** | ServiceNow incident intake, classification, prioritization, assignment, work and resolution notes, Tier 2 escalation, incident closure |
 | **Identity & Access Management** | AD DS, ADUC, users, groups, OUs, domain join, delegated administration, least privilege |
 | **Account Security & Support** | Password resets, account unlocks, account restrictions, Group Policy account policies, fine-grained password policies |
-| **Networking & Infrastructure** | TCP/IP, IPv4, DNS, DHCP, RRAS, NAT, Windows Time/NTP, connectivity troubleshooting |
+| **Networking & Infrastructure** | TCP/IP, IPv4, DNS, DHCP, RRAS, NAT, Windows Time/NTP, APIPA and DHCP lease troubleshooting, connectivity troubleshooting |
 | **Administration & Scripting** | PowerShell, RSAT, Windows Server Manager, directory queries, bulk user provisioning |
 | **End-User Support** | Account and application troubleshooting, remote assistance, hardware configuration, issue escalation, technical documentation |
 | **Version Control & Tools** | Git, GitHub, Visual Studio Code |
@@ -52,9 +52,10 @@ All three projects use the same Windows Server 2025 / Windows 11 VirtualBox home
 
 ### 🎫 [IT Support and Ticketing Lab](https://github.com/DigiBanham/IT-Support-and-Ticketing)
 
-- Documented three simulated ServiceNow support scenarios: a domain account lockout, a delegated password-reset access denial and a new employee domain account.
+- Documented five simulated ServiceNow support scenarios across identity and access (domain account lockout, delegated password-reset access denial, new employee domain account) and DHCP network connectivity.
 - Investigated the lockout in ADUC, recovered the account and recorded the incident as Resolved; provisioned the new account in its departmental OU with a required password change at first sign-in.
 - Reproduced the permission-denied error outside the Help Desk account's delegated scope and escalated it to Tier 2 for authorization review without modifying permissions.
+- Worked two DHCP connectivity incidents with the same symptom: restored a stopped DHCP Server service, and diagnosed a workstation APIPA address over PowerShell Remoting, renewed its lease and verified gateway and DNS connectivity.
 
 ### 🏢 [Active Directory Domain Services Portfolio](https://github.com/DigiBanham/Active-Directory-DS-Portfolio)
 
@@ -74,7 +75,7 @@ Each repository documents implementation steps, verification evidence and troubl
 
 ## 📚 Currently Learning
 
-- **IT Service Management & Tier 1 Support:** Service Catalog request fulfillment, approvals, assignment-group routing, SLA awareness, formal ticket closure, and ticket-based Windows endpoint troubleshooting.
+- **IT Service Management & Tier 1 Support:** Service Catalog request fulfillment, approvals, assignment-group routing, SLA awareness and additional ticket-based Windows endpoint troubleshooting.
 - **Authentication Diagnostics:** Windows Event Viewer, account lockout investigation, and native Active Directory PowerShell diagnostics.
 - **Windows Administration:** Group Policy application and troubleshooting, shared folders, NTFS permissions, and effective access validation.
 - **Networking:** CompTIA Network+ preparation and practical network troubleshooting.
