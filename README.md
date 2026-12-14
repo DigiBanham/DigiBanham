@@ -16,6 +16,8 @@
 ![CompTIA A+ Certified](https://img.shields.io/badge/CompTIA-A%2B%20Certified-brightgreen?style=flat-square)
 ![CompTIA Network+ In Progress](https://img.shields.io/badge/CompTIA-Network%2B%20In%20Progress-orange?style=flat-square)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Peralta-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-peralta-816818374/)
+
 Bilingual: English • Spanish
 
 </div>
