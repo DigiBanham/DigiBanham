@@ -41,7 +41,7 @@ I'm transitioning into IT infrastructure, combining professional end-user suppor
 | --- | --- |
 | **Operating Systems & Virtualization** | Windows Server 2025, Windows 11, Oracle VirtualBox |
 | **IT Service Management (lab)** | ServiceNow incident intake, classification, prioritization, assignment, work and resolution notes, Tier 2 escalation, incident closure |
-| **Identity & Access Management** | AD DS, ADUC, users, groups, OUs, domain join, delegated administration, least privilege |
+| **Identity & Access Management** | AD DS, ADUC, users, groups, OUs, AGDLP, NTFS permissions, domain join, delegated administration, least privilege |
 | **Account Security & Support** | Password resets, account unlocks, account restrictions, Group Policy account policies, fine-grained password policies |
 | **Networking & Infrastructure** | TCP/IP, IPv4, DNS, DHCP, RRAS, NAT, Windows Time/NTP, APIPA and DHCP lease troubleshooting, connectivity troubleshooting |
 | **Administration & Scripting** | PowerShell, RSAT, Windows Server Manager, directory queries, bulk user provisioning |
@@ -63,13 +63,13 @@ All three projects use the same Windows Server 2025 / Windows 11 VirtualBox home
 
 - Deployed AD DS and verified domain integration, directory health and domain-user authentication.
 - Provisioned and verified 1,000 lab users using an attributed third-party PowerShell script; administered users, OUs, groups and account policies.
+- Implemented AGDLP group nesting and assigned NTFS folder permissions to a Domain Local group; effective-access testing is in progress.
 - Practiced authentication troubleshooting, password recovery and least-privilege delegation with RSAT; validated authorized and denied operations.
 
 ### 🌐 [Windows Server Infrastructure Lab](https://github.com/DigiBanham/Windows-Server-Infrastructure-Lab)
 
 - Built and configured the virtual environment, static addressing, DNS, DHCP and RRAS/NAT.
 - Verified client network connectivity and investigated DNS registration, forwarder reachability and Windows Time synchronization.
-- Documented initial group-based NTFS permissions, with effective access and file services expansion in progress.
 
 Each repository documents implementation steps, verification evidence and troubleshooting. Completed results are kept separate from ongoing learning.
 
