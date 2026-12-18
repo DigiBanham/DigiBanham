@@ -63,7 +63,7 @@ All three projects use the same Windows Server 2025 / Windows 11 VirtualBox home
 
 - Deployed AD DS and verified domain integration, directory health and domain-user authentication.
 - Provisioned and verified 1,000 lab users using an attributed third-party PowerShell script; administered users, OUs, groups and account policies.
-- Implemented AGDLP group nesting and assigned NTFS folder permissions to a Domain Local group; effective-access testing is in progress.
+- Implemented AGDLP with least-privilege NTFS permissions on a Domain Local group; verified effective access for a member and a non-member, including a denied share connection from a client.
 - Practiced authentication troubleshooting, password recovery and least-privilege delegation with RSAT; validated authorized and denied operations.
 
 ### 🌐 [Windows Server Infrastructure Lab](https://github.com/DigiBanham/Windows-Server-Infrastructure-Lab)
@@ -79,7 +79,7 @@ Each repository documents implementation steps, verification evidence and troubl
 
 - **IT Service Management & Tier 1 Support:** Service Catalog request fulfillment, approvals, assignment-group routing, SLA awareness and additional ticket-based Windows endpoint troubleshooting.
 - **Authentication Diagnostics:** Windows Event Viewer, account lockout investigation, and native Active Directory PowerShell diagnostics.
-- **Windows Administration:** Group Policy application and troubleshooting, shared folders, NTFS permissions, and effective access validation.
+- **Windows Administration:** Group Policy application and troubleshooting, shared folders and file server permissions.
 - **Networking:** CompTIA Network+ preparation and practical network troubleshooting.
 
 Upcoming learning: Microsoft 365 and Entra ID administration. Longer-term projects include Windows Server Core, advanced PowerShell automation, and hybrid identity.
